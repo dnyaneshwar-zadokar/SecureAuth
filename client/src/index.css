@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F46E5; /* Indigo 600 */
+  --color-primary-hover: #4338CA;
+  --color-background: #0F172A; /* Slate 900 */
+  --color-surface: #1E293B; /* Slate 800 */
+  --color-surface-hover: #334155;
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #94A3B8;
+  --color-border: #334155;
+  --color-error: #EF4444;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Glassmorphism utility classes */
+.glass {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.input-style {
+  @apply w-full bg-[#0F172A] border border-[#334155] rounded-xl px-4 py-3 text-[#F8FAFC] 
+  focus:outline-none focus:ring-2 focus:ring-[#4F46E5] focus:border-transparent transition-all;
+}
+
+.btn-primary {
+  @apply w-full bg-[#4F46E5] hover:bg-[#4338CA] text-white font-medium py-3 rounded-xl 
+  transition-all active:scale-[0.98] shadow-lg shadow-indigo-500/20 disabled:opacity-70 disabled:cursor-not-allowed;
+}

@@ -1,0 +1,10 @@
+{
+  "name": "secureauth-mern",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "install-server": "cd server && npm install",
+    "vercel-build": "npm run build && npm run install-server"
+  },
+  "dependencies": {}
+}
